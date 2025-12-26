@@ -1,0 +1,101 @@
+
+:root {
+  --bpjs-green: #007BFF; /* A calming and professional blue, similar to official BPJS Kesehatan green */
+  --primary-text: #333333;
+  --secondary-text: #666666;
+  --background-light: #F9FAFB;
+  --background-white: #FFFFFF;
+  --border-color: #E0E0E0;
+  --error-color: #D32F2F;
+  --success-color: #388E3C;
+}
+
+body {
+  font-family: 'Inter', 'Roboto', 'Poppins', sans-serif;
+  color: var(--primary-text);
+  background-color: var(--background-light);
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--primary-text);
+  font-weight: 700;
+  margin-bottom: 0.5em;
+}
+
+h1 { font-size: 2.5em; }
+h2 { font-size: 2em; }
+h3 { font-size: 1.75em; }
+h4 { font-size: 1.5em; }
+h5 { font-size: 1.25em; }
+h6 { font-size: 1em; }
+
+p {
+  margin-bottom: 1em;
+}
+
+a {
+  color: var(--bpjs-green);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Basic form styling for consistency */
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+textarea,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  box-sizing: border-box; /* Ensures padding doesn't increase total width */
+  font-family: 'Inter', 'Roboto', 'Poppins', sans-serif;
+  font-size: 1em;
+}
+
+button {
+  background-color: var(--bpjs-green);
+  color: var(--background-white);
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3; /* Darker shade for hover effect */
+}
+
+/* Utility classes for layout and spacing */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mt-20 { margin-top: 20px; }
+.mb-20 { margin-bottom: 20px; }
+.py-40 { padding-top: 40px; padding-bottom: 40px; }

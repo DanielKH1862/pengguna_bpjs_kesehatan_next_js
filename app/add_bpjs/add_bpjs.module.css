@@ -1,0 +1,25 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f4f8;
+  padding: 2rem;
+}
+
+.formWrapper {
+  background-color: #ffffff;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 700px;
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #1e3a8a; /* BPJS Blue */
+  text-align: center;
+  margin-bottom: 2rem;
+}

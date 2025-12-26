@@ -1,0 +1,139 @@
+.chatButton {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 16px rgba(102, 126, 234, 0.4);
+  transition: all 0.3s ease;
+  z-index: 50;
+  font-size: 24px;
+}
+
+.chatButton:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 24px rgba(102, 126, 234, 0.6);
+}
+
+.chatButton:active {
+  transform: scale(0.95);
+}
+
+.chatButton:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.3);
+}
+
+.chatIcon {
+  width: 28px;
+  height: 28px;
+  stroke: currentColor;
+}
+
+.tooltip {
+  position: absolute;
+  bottom: 80px;
+  right: 0;
+  background-color: #2d3748;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+  animation: tooltipFadeIn 0.2s ease-in-out;
+}
+
+.tooltip::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  right: 12px;
+  width: 8px;
+  height: 8px;
+  background-color: #2d3748;
+  clip-path: polygon(0% 0%, 100% 100%, 0% 100%);
+}
+
+@keyframes tooltipFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Keyboard Navigation Support */
+.chatButton:focus-visible {
+  outline: 2px solid #667eea;
+  outline-offset: 2px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .chatButton {
+    bottom: 24px;
+    right: 24px;
+    width: 54px;
+    height: 54px;
+  }
+
+  .chatIcon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .tooltip {
+    bottom: 70px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .chatButton {
+    bottom: 16px;
+    right: 16px;
+    width: 50px;
+    height: 50px;
+  }
+
+  .chatIcon {
+    width: 22px;
+    height: 22px;
+  }
+
+  .tooltip {
+    bottom: 65px;
+    padding: 6px 10px;
+    font-size: 11px;
+  }
+}
+
+/* Accessibility: Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .chatButton,
+  .tooltip {
+    transition: none;
+    animation: none;
+  }
+
+  .chatButton:hover {
+    transform: none;
+  }
+
+  .chatButton:active {
+    transform: none;
+  }
+}
